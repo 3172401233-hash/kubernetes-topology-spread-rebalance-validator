@@ -1,0 +1,14 @@
+{
+  "name": "k8s-topology-spread-rebalance-validator",
+  "version": "1.0.0",
+  "description": "Transactional validator for Kubernetes topology spread, rebalance and cluster scale-down under concurrency",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "start": "node src/demo.js"
+  }
+}
